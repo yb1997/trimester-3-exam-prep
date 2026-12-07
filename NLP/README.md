@@ -1,6 +1,6 @@
 # NLP Exam Prep
 
-End-semester exam prep for **Natural Language Processing** (BITS Pilani WILP, Trimester 3). The exam is MCQ and concept-focused: fundamentals and first principles, no coding.
+End-semester exam prep for **Natural Language Processing** (BITS Pilani WILP, Trimester 3). **Exam (Slot 2): Sat 26 Dec 2026, 12:30–2:30 PM IST**, onsite. The exam is MCQ and concept-focused: fundamentals and first principles, no coding.
 
 ## Files (use in this order)
 

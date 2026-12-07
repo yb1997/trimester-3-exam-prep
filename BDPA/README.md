@@ -1,6 +1,6 @@
 # Big Data Platforms & Analytics: Exam Prep
 
-End-semester exam prep for **Big Data Platforms & Analytics** (BITS Pilani WILP, Trimester 3). Exam: 40%, 2 hours.
+End-semester exam prep for **Big Data Platforms & Analytics** (BITS Pilani WILP, Trimester 3). **Exam (Slot 2): Sun 27 Dec 2026, 12:30–2:30 PM IST**, onsite, 40% weight. Other slots: check Lumen.
 
 ## Files (use in this order)
 
