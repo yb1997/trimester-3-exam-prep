@@ -11,7 +11,7 @@ End-semester exam prep for **Natural Language Processing** (BITS Pilani WILP, Tr
 | [NLP_Likely_Questions.pdf](NLP_Likely_Questions.pdf) | 34 likely concept questions with short answers |
 | [NLP_MCQ_Practice_Bank.pdf](NLP_MCQ_Practice_Bank.pdf) | 163 practice MCQs with an answer key |
 | [NLP_Study_Notes.pdf](NLP_Study_Notes.pdf) | Full notes, Week 0–13, plus a glossary |
-| [NLP_Revision_Plan.pdf](NLP_Revision_Plan.pdf) | Day-by-day revision plan and MCQ technique (written before the sample paper was found; add written-answer practice) |
+| [NLP_Revision_Plan.pdf](NLP_Revision_Plan.pdf) | Day-by-day plan with daily written-answer practice from the sample paper, two timed written mocks, and written-answer and MCQ technique |
 
 ## Topics
 
