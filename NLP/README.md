@@ -1,6 +1,6 @@
 # NLP Exam Prep
 
-End-semester exam prep for **Natural Language Processing** (BITS Pilani WILP, Trimester 3). **Exam (Slot 2): Sat 26 Dec 2026, 12:30–2:30 PM IST**, onsite. The exam is MCQ and concept-focused: fundamentals and first principles, no coding.
+End-semester exam prep for **Natural Language Processing** (BITS Pilani WILP, Trimester 3). **Exam (Slot 2): Sat 26 Dec 2026, 12:30–2:30 PM IST**, onsite. The exam is concept-focused: fundamentals and first principles, no coding. **The official sample paper is 4 written-answer questions (40 marks, 2.5 h), not MCQs**, so practise short written explanations with small worked examples, not just MCQs.
 
 ## Files (use in this order)
 
@@ -11,7 +11,7 @@ End-semester exam prep for **Natural Language Processing** (BITS Pilani WILP, Tr
 | [NLP_Likely_Questions.pdf](NLP_Likely_Questions.pdf) | 34 likely concept questions with short answers |
 | [NLP_MCQ_Practice_Bank.pdf](NLP_MCQ_Practice_Bank.pdf) | 163 practice MCQs with an answer key |
 | [NLP_Study_Notes.pdf](NLP_Study_Notes.pdf) | Full notes, Week 0–13, plus a glossary |
-| [NLP_Revision_Plan.pdf](NLP_Revision_Plan.pdf) | Day-by-day revision plan and MCQ technique |
+| [NLP_Revision_Plan.pdf](NLP_Revision_Plan.pdf) | Day-by-day revision plan and MCQ technique (written before the sample paper was found; add written-answer practice) |
 
 ## Topics
 

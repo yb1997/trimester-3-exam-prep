@@ -1,6 +1,6 @@
 # Healthcare Data Analytics: End-Sem Exam Prep
 
-Student-made revision material for the **Healthcare Data Analytics** course (BITS Pilani WILP, Trimester 3), end-sem exam (Slot 2) on **Sat 26 Dec 2026, 9:30–11:30 AM IST**, onsite.
+Student-made revision material for the **Healthcare Data Analytics** course (BITS Pilani WILP, Trimester 3), end-sem exam (Slot 2) on **Sat 26 Dec 2026, 9:30–11:30 AM IST**, onsite. Per the official model papers: closed book, 2 hours, 40 marks, 4 descriptive questions (5-mark parts plus one 10-mark question on integrating HIS, HMIS, MIS, EMR, DSS and ICU monitoring).
 
 **Living version (updated from student feedback):** comment on the Google Docs, and fixes are made there.
 - [HDA Study Notes](https://docs.google.com/document/d/1D3I3KB-6zf_W9qCeZiCdZnlu0KjRIj9zfIHUrz_hyJk/edit)

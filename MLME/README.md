@@ -1,6 +1,6 @@
 # Machine Learning Model Engineering: Exam Prep
 
-End-semester exam prep for **Machine Learning Model Engineering** (BITS Pilani WILP, Trimester 3). **Exam (Slot 2): Sun 27 Dec 2026, 9:30–11:30 AM IST**, onsite. Expect numericals (percentiles, PSI, model size, latency budgets), scenario choices and system-design answers.
+End-semester exam prep for **Machine Learning Model Engineering** (BITS Pilani WILP, Trimester 3). **Exam (Slot 2): Sun 27 Dec 2026, 9:30–11:30 AM IST**, onsite. Expect numericals (percentiles, PSI, model size, latency budgets, servers needed, batching throughput, cache hit-rate latency), scenario choices and system-design answers. The two official model papers state 2 h and 2.5 h; confirm the duration on your hall ticket.
 
 ## Files (use in this order)
 

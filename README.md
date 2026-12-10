@@ -9,11 +9,18 @@ Student-made revision material for the four Trimester 3 courses, end-semester ex
 | **Machine Learning Model Engineering** (MDSDF408) | **Sun 27 Dec**, 9:30–11:30 AM | [MLME Rapid Revision Q&A](MLME/MLME_Rapid_Revision_QA.pdf) (5 pages) | [MLME/](MLME/) · notes, cheat sheet, plan |
 | **Big Data Platforms & Analytics** (MDSDF409) | **Sun 27 Dec**, 12:30–2:30 PM | [BDPA Exam Q&A](BDPA/BDPA_Exam_QA.pdf) (7 pages) | [BDPA/](BDPA/) · notes, cheat sheet, practice questions, plan |
 
-All exams are 2 hours, onsite. Times above are **Slot 2**; if you registered for a different slot, check your own date on Lumen. Last date to register or change your exam centre: **14 Dec 2026, 11:59 PM**.
+All exams are onsite, closed book, 40% weight. The Slot 2 timings are 2 hours, but the NLP and one MLME model paper say 2.5 hours, so confirm the duration on your hall ticket. Times above are **Slot 2**; if you registered for a different slot, check your own date on Lumen. Last date to register or change your exam centre: **14 Dec 2026, 11:59 PM**.
 
 **Short on time?** Each course's Q&A PDF condenses the full notes into the most likely questions with one-line answers (★ = high-yield). Then use the cheat sheet on exam morning.
 
-**Official model question papers:** each course folder now has a `Model_Papers/` folder with the model papers published on Lumen (HDA ×2, NLP, MLME ×2, BDPA). Try one under exam conditions before the exam.
+**Official model question papers:** each course folder has a `Model_Papers/` folder with the model papers published on Lumen (HDA ×2, NLP, MLME ×2, BDPA). Try one under exam conditions before the exam. What they show about the format:
+
+| Course | Model paper format |
+|---|---|
+| HDA | 4 questions, 40 marks, 2 h: 5-mark descriptive and scenario questions plus one 10-mark integration question (HIS, HMIS, MIS, EMR, DSS, ICU monitoring) |
+| NLP | 4 questions, 40 marks, 2.5 h: **written answers, not MCQs**, with small worked examples (n-grams, TF-IDF) |
+| MLME | 4 questions, 40 marks: scenario questions with **numericals** (servers needed, batching throughput, cache latency) |
+| BDPA | One e-commerce case study across 4 questions, including **writing PySpark code** (filter, map, aggregate, salting) |
 
 **Downloading:** open a PDF and use the download button, or use *Code → Download ZIP* for everything.
 
