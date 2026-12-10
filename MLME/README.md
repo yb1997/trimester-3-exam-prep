@@ -15,4 +15,13 @@ End-semester exam prep for **Machine Learning Model Engineering** (BITS Pilani W
 
 Inference modes and latency · serving architecture and rollouts · ML CI/CD · monitoring and drift (PSI, KS) · continuous training · ONNX, quantisation, distillation · trade-offs, scaling and cost · feature stores · data pipelines and Kafka · security, privacy and fairness · multi-model systems and RAG · ML system design
 
+## Official model question papers
+
+These are the model question papers published on Lumen (MSc DS&AI Orientation – Cohort 2 → Model Question Paper), copied here as-is.
+
+| File | What it is |
+|---|---|
+| [MLME_Model_Paper_1.pdf](Model_Papers/MLME_Model_Paper_1.pdf) | Model paper (2 pages): autoscaling, online vs batch, dynamic-batching numericals, reproducibility and model registry, drift and observability |
+| [MLME_Model_Paper_2.docx](Model_Papers/MLME_Model_Paper_2.docx) | Model paper, "for reference only": scaling and server-count numericals, rollout and rollback, data checks, CI/CD/CT, monitoring, retraining, cache latency, edge deployment |
+
 These are student notes built from the course material, not official course content. Check anything surprising against the lectures.

@@ -13,6 +13,8 @@ All exams are 2 hours, onsite. Times above are **Slot 2**; if you registered for
 
 **Short on time?** Each course's Q&A PDF condenses the full notes into the most likely questions with one-line answers (★ = high-yield). Then use the cheat sheet on exam morning.
 
+**Official model question papers:** each course folder now has a `Model_Papers/` folder with the model papers published on Lumen (HDA ×2, NLP, MLME ×2, BDPA). Try one under exam conditions before the exam.
+
 **Downloading:** open a PDF and use the download button, or use *Code → Download ZIP* for everything.
 
-These are student notes built from lectures, slides, lesson videos and readings. They aren't official course material, so check anything surprising against the course content.
+Apart from the `Model_Papers/` folders, these are student notes built from lectures, slides, lesson videos and readings. They aren't official course material, so check anything surprising against the course content.

@@ -16,4 +16,12 @@ End-semester exam prep for **Big Data Platforms & Analytics** (BITS Pilani WILP,
 
 Big data constraints and scaling · fault tolerance, CAP, ACID vs BASE · MapReduce · Hadoop vs Spark · RDDs · lazy evaluation, DAG and Catalyst · resilience and checkpointing · partitioning, skew, salting and broadcast · distributed ML and TensorFlow strategies · stream processing
 
+## Official model question paper
+
+These are the model question papers published on Lumen (MSc DS&AI Orientation – Cohort 2 → Model Question Paper), copied here as-is.
+
+| File | What it is |
+|---|---|
+| [BDPA_Model_Paper.docx](Model_Papers/BDPA_Model_Paper.docx) | One e-commerce case study: scale-up limits, ACID vs BASE, MapReduce flow, Hadoop vs Spark for iterative ML, a PySpark task with lazy evaluation, narrow/wide dependencies and salting, data locality, lineage and checkpointing |
+
 These are student notes built from the course material, not official course content. Check anything surprising against the lectures.

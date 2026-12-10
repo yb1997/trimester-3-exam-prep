@@ -20,4 +20,13 @@ The PDFs below are a snapshot (7 Dec 2026; notes and cheat sheet shortened and t
 
 **Not yet covered:** the Week 13 live session (HIE implementation, use cases, ABDM), which hadn't happened when these were written.
 
-These are student notes, not official course material. Check anything surprising against the slides.
+## Official model question papers
+
+These are the model question papers published on Lumen (MSc DS&AI Orientation – Cohort 2 → Model Question Paper), copied here as-is.
+
+| File | What it is |
+|---|---|
+| [HDA_Model_Paper_1.doc](Model_Papers/HDA_Model_Paper_1.doc) | Scenario-style paper: department coordination, structured vs unstructured data, system requirements, indicators, report types (4 questions, 40 marks, 2 h) |
+| [HDA_Model_Paper_2.doc](Model_Papers/HDA_Model_Paper_2.doc) | Concept-style paper: HIS, HMIS, MIS, and a 10-mark question on integrating HIS/HMIS/MIS/EMR/DSS/ICU monitoring |
+
+Apart from the model papers, these are student notes, not official course material. Check anything surprising against the slides.
