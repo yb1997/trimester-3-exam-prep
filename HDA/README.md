@@ -2,11 +2,6 @@
 
 Student-made revision material for the **Healthcare Data Analytics** course (BITS Pilani WILP, Trimester 3), end-sem exam (Slot 2) on **Sat 26 Dec 2026, 9:30–11:30 AM IST**, onsite. Per the official model papers: closed book, 2 hours, 40 marks, 4 descriptive questions × 10 marks (5+5, 7+3 or a single 10), **no MCQs**.
 
-**Living version (updated from student feedback):** comment on the Google Docs, and fixes are made there.
-- [HDA Study Notes](https://docs.google.com/document/d/1D3I3KB-6zf_W9qCeZiCdZnlu0KjRIj9zfIHUrz_hyJk/edit)
-- [HDA Cheat Sheet](https://docs.google.com/document/d/1tC0omC7-MpB4RFvFSoSZH7TluC4bJyA8sRzyAvPoXbo/edit)
-- [HDA Revision Plan](https://docs.google.com/document/d/1UVyy7-QOvHReFu0yGEXUwKqhaoZMfkUjmhgEI9Zq3GY/edit)
-
 The PDFs below are a snapshot from 13 Dec 2026, including the Week 13 live session (HIE security).
 
 | File | What it is | Pages |
