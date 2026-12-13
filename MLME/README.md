@@ -1,14 +1,14 @@
 # Machine Learning Model Engineering: Exam Prep
 
-End-semester exam prep for **Machine Learning Model Engineering** (BITS Pilani WILP, Trimester 3). **Exam (Slot 2): Sun 27 Dec 2026, 9:30–11:30 AM IST**, onsite. Expect numericals (percentiles, PSI, model size, latency budgets, servers needed, batching throughput, cache hit-rate latency), scenario choices and system-design answers. The two official model papers state 2 h and 2.5 h; confirm the duration on your hall ticket.
+End-semester exam prep for **Machine Learning Model Engineering** (BITS Pilani WILP, Trimester 3). **Exam (Slot 2): Sun 27 Dec 2026, 9:30–11:30 AM IST**, onsite. Per the exam overview shared in Week 13: **4 compulsory questions × 10 marks**, each split 5+5 (then 3+2 or 2+3), 2 hours, closed book, typed answers. Every question opens with a business scenario. About 5–6 marks are simple calculations: batching throughput, latency percentiles, replicas needed, spot-instance cost, servers for a traffic level, and model compression.
 
 ## Files (use in this order)
 
 | File | What it is | Pages |
 |---|---|---|
-| [MLME_Rapid_Revision_QA.pdf](MLME_Rapid_Revision_QA.pdf) | **Short on time? Start here.** 133 questions with one-line answers across all 13 weeks, ★ = high-yield, worked numericals at the end | 5 |
+| [MLME_Rapid_Revision_QA.pdf](MLME_Rapid_Revision_QA.pdf) | **Short on time? Start here.** 142 questions with one-line answers across all 13 weeks, ★ = high-yield, worked numericals at the end | 6 |
 | [MLME_Cheat_Sheet.pdf](MLME_Cheat_Sheet.pdf) | All 13 weeks condensed, with 36 likely questions | 11 |
-| [MLME_Study_Notes.pdf](MLME_Study_Notes.pdf) | Full notes, Weeks 1–13, every in-class activity with its answer, plus a glossary | 69 |
+| [MLME_Study_Notes.pdf](MLME_Study_Notes.pdf) | Full notes, Weeks 1–13, every in-class activity with its answer, the exam format with six worked calculations, plus a glossary | 70 |
 | [MLME_Revision_Plan.pdf](MLME_Revision_Plan.pdf) | Day-by-day plan to the exam, plus exam technique | 2 |
 
 ## Topics
