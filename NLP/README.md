@@ -7,6 +7,7 @@ End-semester exam prep for **Natural Language Processing** (BITS Pilani WILP, Tr
 | File | What it is |
 |---|---|
 | [NLP_Rapid_Revision_QA.pdf](NLP_Rapid_Revision_QA.pdf) | **Short on time? Start here.** 142 high-yield questions with short answers across all 13 weeks (7 pages). ★ = must-know |
+| [NLP_Slot1_Paper_Answers.pdf](NLP_Slot1_Paper_Answers.pdf) | **New:** the 4 questions reported from the Slot 1 paper, with model answers (3 pages). Good practice for the written format |
 | [NLP_Cheat_Sheet.pdf](NLP_Cheat_Sheet.pdf) | All 13 weeks condensed, plus a "course wording vs textbook" trap table |
 | [NLP_Likely_Questions.pdf](NLP_Likely_Questions.pdf) | 34 likely concept questions with short answers |
 | [NLP_MCQ_Practice_Bank.pdf](NLP_MCQ_Practice_Bank.pdf) | 163 practice MCQs with an answer key |
