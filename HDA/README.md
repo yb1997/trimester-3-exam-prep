@@ -9,6 +9,7 @@ The PDFs below are a snapshot from 13 Dec 2026, including the Week 13 live sessi
 | [HDA_Study_Notes.pdf](HDA_Study_Notes.pdf) | Short visual notes: Tier 1 → 3 lessons following one patient, each with the idea in plain words, a picture, the course's worked example, a 5-mark answer plan and a self-test | 15 |
 | [HDA_Cheat_Sheet.pdf](HDA_Cheat_Sheet.pdf) | Short visual version: one patient's night, with a picture, an example and a self-test per topic, plus a common-traps table | 7 |
 | [HDA_Revision_Plan.pdf](HDA_Revision_Plan.pdf) | Exam scope and format, and a day-by-day plan from 7 to 26 Dec | 2 |
+| [HDA_Model_Paper_Answers.pdf](HDA_Model_Paper_Answers.pdf) | **New, 21 Dec.** Model answers to all 14 questions in both model papers: 5-mark answers sized to about a page, 10-mark answers with a diagram, each with a worked example (MIS workflow, HIS/CIS information flow, HMIS gaps → interventions) | 17 |
 | [HDA_Rapid_Revision_QA.pdf](HDA_Rapid_Revision_QA.pdf) | **Short on time? Start here.** 84 likely questions with one-line answers, lesson by lesson (★ = high-yield), plus 8 answer plans | 4 |
 
 **Sources:** the live-session slides (Weeks 1–11), the Week 3 video modules, the live-session recordings and transcripts (Weeks 1–13), the Lumen lesson videos (Weeks 0–13), the four readings shared on Lumen, and the lab pages.

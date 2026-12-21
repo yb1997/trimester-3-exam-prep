@@ -4,10 +4,12 @@ Student-made revision material for the four Trimester 3 courses, end-semester ex
 
 | Course | Exam (Slot 2, IST) | Start with | Everything |
 |---|---|---|---|
-| **Healthcare Data Analytics** (MDSDF427) | **Sat 26 Dec**, 9:30–11:30 AM | [HDA Rapid Revision Q&A](HDA/HDA_Rapid_Revision_QA.pdf) (4 pages) | [HDA/](HDA/) · notes, cheat sheet, plan |
+| **Healthcare Data Analytics** (MDSDF427) | **Sat 26 Dec**, 9:30–11:30 AM | [HDA Rapid Revision Q&A](HDA/HDA_Rapid_Revision_QA.pdf) (4 pages) | [HDA/](HDA/) · model paper answers, notes, cheat sheet, plan |
 | **Natural Language Processing & Understanding** (MDSDF411) | **Sat 26 Dec**, 12:30–2:30 PM | [NLP Rapid Revision Q&A](NLP/NLP_Rapid_Revision_QA.pdf) (7 pages) | [NLP/](NLP/) · Slot 1 paper answers, notes, cheat sheet, likely questions, 163 MCQs, plan |
 | **Machine Learning Model Engineering** (MDSDF408) | **Sun 27 Dec**, 9:30–11:30 AM | [MLME Rapid Revision Q&A](MLME/MLME_Rapid_Revision_QA.pdf) (6 pages) | [MLME/](MLME/) · notes, cheat sheet, plan |
 | **Big Data Platforms & Analytics** (MDSDF409) | **Sun 27 Dec**, 12:30–2:30 PM | [BDPA Exam Q&A](BDPA/BDPA_Exam_QA.pdf) (7 pages) | [BDPA/](BDPA/) · notes, cheat sheet, practice questions, plan |
+
+**New 21 Dec:** [HDA model paper answers](HDA/HDA_Model_Paper_Answers.pdf), worked answers to both HDA model papers. Students from an earlier slot said the real HDA paper was close to the model papers.
 
 **Updated 13 Dec:** the HDA, BDPA and MLME notes now include the Week 12–13 material. HDA, BDPA and MLME papers are descriptive (written answers), not MCQ.
 
